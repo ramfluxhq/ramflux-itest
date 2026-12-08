@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! S13 production push registration: root-bound devices, authenticated gateway sessions and
 //! node-owned provider credentials mounted into notify.

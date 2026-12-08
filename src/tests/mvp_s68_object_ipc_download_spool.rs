@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T25-A4 (CTRL-104 / OBJ-IPC-01): the bounded local-bus DOWNLOAD spool, proven on the real object-v3
 // stack through the public `rf` CLI -> rfd bus -> SDK path. Symmetric to the T25-A3 UPLOAD spool

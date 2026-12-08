@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Live outgoing sibling rows, observed through subscription before any explicit history sync.
 use ramflux_sdk::LocalBusClient;

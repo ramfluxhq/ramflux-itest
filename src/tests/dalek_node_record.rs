@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! A frozen integration-node signature shared with the product crypto vectors.
 use ed25519_dalek::{Signature, SigningKey};

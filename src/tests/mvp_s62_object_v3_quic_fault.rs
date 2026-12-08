@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T24-A3: relay QUIC persistent-client fault realnet. Over the real object-v3 stack, driven only
 // through the public rf CLI -> rfd bus -> SDK (never a raw bus), this proves the T24 client pool's

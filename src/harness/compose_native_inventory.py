@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (c) 2026 Span Brain
+# Copyright (c) 2026 Sylvode LLC
 
 """Validate provider environments using the Rust field policy without printing credentials."""
 import importlib.util

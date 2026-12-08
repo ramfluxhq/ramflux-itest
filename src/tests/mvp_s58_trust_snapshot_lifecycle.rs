@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T23-A1: federation trust snapshot lifecycle over the real object-v3 stack. Proves the relay's
 // live snapshot refresh, fail-closed status/hard-stale gating, monotonic rollback rejection, and

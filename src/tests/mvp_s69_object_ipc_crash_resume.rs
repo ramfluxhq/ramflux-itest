@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T25-A5 (OBJ-IPC-01): the durable object-IPC crash-resume seam, proven on the real object-v3 stack
 // through the public `rf` CLI -> rfd bus -> SDK path. Closes the one crash window the in-memory spools

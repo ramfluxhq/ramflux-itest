@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T21-A1: the public SDK object bus (object.put/get/tombstone) must drive the owner
 // GatewayIssued v3 path over the relay client-facing QUIC listener end to end, proving the

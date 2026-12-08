@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Born-v3 attachment delivery through two ordinary CLI daemons and the discovered QUIC relay.
 #![cfg(feature = "realnet")]

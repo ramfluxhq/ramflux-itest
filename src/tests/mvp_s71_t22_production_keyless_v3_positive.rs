@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T22-A3-PROD-POSITIVE: prove the REAL production `deploy/docker-compose.yml` (not any
 // `docker-compose.itest*.yml`) boots in keyless v3 mode, that the relay's client-facing QUIC

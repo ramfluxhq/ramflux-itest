@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Native demo CLI verification against signed discovery, gateway sessions and relay QUIC.
 use ramflux_protocol::WellKnownClientRecord;

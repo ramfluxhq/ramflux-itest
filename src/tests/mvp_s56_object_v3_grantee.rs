@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T21-A2: a distinct grantee (B) downloads and acknowledges an object that owner A uploaded and
 // shared through a DM attachment, entirely over the v3 GatewayIssued QUIC path. A signs a Get+Ack

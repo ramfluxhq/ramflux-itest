@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Native safety numbers follow the account anchor while roster verification follows authority.
 #![cfg(feature = "realnet")]

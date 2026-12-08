@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T23-A2b1: gateway ATTESTATION private-key rotation over the real object-v3 stack, isolated from
 // node-root rotation (T23-A2a) and provider-signing-key rotation (T23-A2b2). The gateway reads its

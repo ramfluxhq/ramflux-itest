@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Shared production trust signing for acceptance fixtures and deployment tooling.
 /// Gateway v3 issuer certificate: binds the gateway attestation public key to the node root, signed by

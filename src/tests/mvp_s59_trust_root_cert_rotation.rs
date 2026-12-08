@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T23-A2a: node-root rotation overlap + gateway certificate renewal / revocation / retirement over
 // the real object-v3 stack, isolated from provider-signing-key and attestation-key rotation (those

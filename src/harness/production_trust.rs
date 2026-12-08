@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Shared production-compose test trust material and cleanup.
 /// RAII holder for the test-generated production trust material. Writes the three files the production

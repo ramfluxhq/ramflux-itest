@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T25-A1 (CTRL-099 / OBJ-IPC-01): the symmetric 1 MiB local-bus frame cap + compact object.put
 // response, proven on the real object-v3 stack through the public rf CLI -> rfd bus -> SDK path.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: BSD-3-Clause
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! PERF-D1-2 realnet: public-path relay QUIC capacity macrobench (topology B).
 //!

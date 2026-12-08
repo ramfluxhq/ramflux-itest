@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Reproduce the relay boundary when terminal signaling races a peer's lease refresh.
 use ramflux_node_core::{NodeCoreError, VoiceRelayState};

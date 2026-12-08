@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Materialize fixture discovery identities as mounted secrets rather than container environment.
 use std::{io::Write, path::Path};

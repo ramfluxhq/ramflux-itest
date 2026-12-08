@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Persistent demo trust provisioning and signed discovery/QUIC verification.
 #[path = "../harness/production_trust_signing.rs"]

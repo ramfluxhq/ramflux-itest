@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Synthetic mono Opus packets over RTP/SFrame, checked at both sides of opaque UDP forwarding.
 use super::*;

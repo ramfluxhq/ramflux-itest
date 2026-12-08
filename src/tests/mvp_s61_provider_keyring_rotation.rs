@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 // T23-A2b2b: provider signing-key (keyring) rotation over the real object-v3 stack. The default
 // production relay verifies the offline-root-signed provider KEYRING and the versioned v4

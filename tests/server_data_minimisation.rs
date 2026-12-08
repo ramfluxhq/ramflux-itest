@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Public server APIs retain encrypted routes without persisting their decryption key.
 use ramflux_node_core::{DevicePushRoute, NodeSecret, NotifyRedbStore, PushProviderKind};

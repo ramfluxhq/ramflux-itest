@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (c) 2026 Span Brain
+// Copyright (c) 2026 Sylvode LLC
 
 //! Two real Compose projects sharing the pinned product's external network declaration.
 use super::super::{add_compose_env_file_arg, compose_down_timeout, run_compose_preflight};
