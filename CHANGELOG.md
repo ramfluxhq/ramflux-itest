@@ -5,6 +5,8 @@
 
 ## Unreleased
 
+- Bump GitHub Actions workflows and compatible Cargo minor/patch dependencies, pin `rustls` to `0.23.46`, and target Dependabot PRs to `next`.
+
 - Read protocol fixtures from the pinned product package resolved by offline Cargo metadata,
   independently of sibling checkouts.
 

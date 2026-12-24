@@ -2,6 +2,7 @@ version: 2
 updates:
   - package-ecosystem: cargo
     directory: /
+    target-branch: "next"
     schedule:
       interval: weekly
       day: saturday
@@ -12,8 +13,13 @@ updates:
       cargo-minor-patch:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+    ignore:
+      # Pinned to 0.23.46 while tests use rustls::ServerConfig::builder and ring::default_provider under -D deprecated.
+      - dependency-name: "rustls"
+        update-types: ["version-update:semver-patch"]
   - package-ecosystem: github-actions
     directory: /
+    target-branch: "next"
     schedule:
       interval: weekly
       day: saturday
